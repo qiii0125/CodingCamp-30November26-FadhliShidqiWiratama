@@ -2,7 +2,7 @@
 
 A lightweight, client-side productivity dashboard built with pure HTML, CSS, and Vanilla JavaScript. All preferences, tasks, and quick links are stored directly in the browser's `localStorage` with zero external dependencies or build steps.
 
-> **Live Demo:** `[Paste your GitHub Pages URL here]`
+> **Live Demo:** `[https://qiii0125.github.io/CodingCamp-30November26-FadhliShidqiWiratama/]`
 
 ## Features
 
